@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">30 Days Fitness</string>
+
+    <!-- Day 1 -->
+    <string name="day1_title">Morning Stretching</string>
+    <string name="day1_short">Start your day with 10 minutes of stretching</string>
+    <string name="day1_full">Begin your fitness journey with morning stretching. Spend 10 minutes stretching all major muscle groups. Focus on your back, legs, arms, and neck. Stretching improves flexibility, reduces muscle tension, and prepares your body for the day ahead. Hold each stretch for 20-30 seconds without bouncing.</string>
+
+    <!-- Day 2 -->
+    <string name="day2_title">15-Minute Walk</string>
+    <string name="day2_short">Take a brisk walk outdoors</string>
+    <string name="day2_full">Walking is one of the simplest and most effective exercises. Walk at a brisk pace for 15 minutes, maintaining good posture. Swing your arms naturally and take deep breaths. Walking improves cardiovascular health, boosts mood, and helps maintain a healthy weight.</string>
+
+    <!-- Day 3 -->
+    <string name="day3_title">Bodyweight Squats</string>
+    <string name="day3_short">Perform 3 sets of 10 bodyweight squats</string>
+    <string name="day3_full">Squats target your quadriceps, hamstrings, glutes, and core. Stand with feet shoulder-width apart, keep your chest up, and lower your body as if sitting back into a chair. Go as low as comfortable, then push through your heels to return to starting position. Rest 60 seconds between sets.</string>
+
+    <!-- Day 4 -->
+    <string name="day4_title">Push-ups</string>
+    <string name="day4_short">Do 3 sets of push-ups (modified if needed)</string>
+    <string name="day4_full">Push-ups strengthen your chest, shoulders, triceps, and core. Start in a plank position with hands slightly wider than shoulders. Lower your body until your chest nearly touches the floor, then push back up. If standard push-ups are challenging, perform them on your knees or against a wall.</string>
+
+    <!-- Day 5 -->
+    <string name="day5_title">Plank Hold</string>
+    <string name="day5_short">Hold a plank position for 30 seconds</string>
+    <string name="day5_full">Planks are excellent for core strength. Get into a push-up position but rest on your forearms. Keep your body in a straight line from head to heels. Engage your core, squeeze your glutes, and hold for 30 seconds. Focus on steady breathing throughout the hold.</string>
+
+    <!-- Day 6 -->
+    <string name="day6_title">Lunges</string>
+    <string name="day6_short">Perform 3 sets of 10 lunges per leg</string>
+    <string name="day6_full">Lunges work your legs and glutes while improving balance. Step forward with one leg, lowering your hips until both knees are bent at 90 degrees. Keep your front knee aligned with your ankle. Push back to start and alternate legs. Maintain an upright torso throughout the movement.</string>
+
+    <!-- Day 7 -->
+    <string name="day7_title">Active Rest Day</string>
+    <string name="day7_short">Light activity like yoga or gentle stretching</string>
+    <string name="day7_full">Rest is crucial for recovery. Today, engage in light activity such as gentle yoga, foam rolling, or easy walking. Focus on mobility exercises and listen to your body. Active recovery helps prevent injury and prepares you for the coming week.</string>
+
+    <!-- Day 8 -->
+    <string name="day8_title">Jumping Jacks</string>
+    <string name="day8_short">Do 3 sets of 20 jumping jacks</string>
+    <string name="day8_full">Jumping jacks are a great cardiovascular exercise. Start with feet together and arms at sides. Jump feet apart while raising arms overhead. Return to starting position. Perform 20 repetitions, rest for 30 seconds, and repeat for 3 sets. This exercise improves coordination and gets your heart rate up.</string>
+
+    <!-- Day 9 -->
+    <string name="day9_title">Mountain Climbers</string>
+    <string name="day9_short">Perform 3 sets of 30-second mountain climbers</string>
+    <string name="day9_full">Mountain climbers combine cardio with core work. Start in a plank position. Drive one knee toward your chest, then quickly switch legs. Continue alternating at a brisk pace. Keep your hips low and core engaged. This exercise builds endurance and strengthens your entire body.</string>
+
+    <!-- Day 10 -->
+    <string name="day10_title">Tricep Dips</string>
+    <string name="day10_short">Do 3 sets of 10 tricep dips using a chair</string>
+    <string name="day10_full">Tricep dips target the back of your arms. Sit on the edge of a stable chair, hands gripping the edge. Slide forward, lowering your body by bending your elbows. Push back up without locking your elbows. Keep shoulders away from ears. Modify by bending knees less for easier version.</string>
+
+    <!-- Day 11 -->
+    <string name="day11_title">High Knees</string>
+    <string name="day11_short">Perform 3 sets of 30-second high knees</string>
+    <string name="day11_full">High knees are an excellent cardio exercise. Stand with feet hip-width apart. Drive one knee up toward your chest, then quickly switch to the other leg. Pump your arms in rhythm. Maintain a quick pace while keeping your core engaged. This exercise improves cardiovascular fitness and coordination.</string>
+
+    <!-- Day 12 -->
+    <string name="day12_title">Glute Bridges</string>
+    <string name="day12_short">Do 3 sets of 12 glute bridges</string>
+    <string name="day12_full">Glute bridges strengthen your glutes and lower back. Lie on your back with knees bent, feet flat on floor. Squeeze your glutes and lift hips toward the ceiling. Hold for a moment at the top, then lower back down. Focus on using your glutes rather than your lower back to lift.</string>
+
+    <!-- Day 13 -->
+    <string name="day13_title">Bicycle Crunches</string>
+    <string name="day13_short">Perform 3 sets of 15 bicycle crunches per side</string>
+    <string name="day13_full">Bicycle crunches target your obliques and entire core. Lie on your back with hands behind head. Lift shoulders off floor. Bring one knee toward chest while twisting opposite elbow toward that knee. Alternate sides in a pedaling motion. Move slowly with control for maximum effect.</string>
+
+    <!-- Day 14 -->
+    <string name="day14_title">Rest and Recovery</string>
+    <string name="day14_short">Focus on hydration and light stretching</string>
+    <string name="day14_full">Two weeks in! Take time to recover properly. Stay hydrated, eat nutritious foods, and do gentle stretching. Consider foam rolling or a massage to release muscle tension. Reflect on your progress and prepare for the second half of your 30-day fitness journey.</string>
+
+    <!-- Day 15 -->
+    <string name="day15_title">Burpees</string>
+    <string name="day15_short">Do 3 sets of 8 burpees</string>
+    <string name="day15_full">Burpees are a full-body exercise that builds strength and endurance. Start standing, drop into a squat, kick feet back into plank, do a push-up, jump feet back to squat, and explosively jump up. Take rest as needed between repetitions. Focus on form rather than speed.</string>
+
+    <!-- Day 16 -->
+    <string name="day16_title">Wall Sit</string>
+    <string name="day16_short">Hold a wall sit position for 45 seconds</string>
+    <string name="day16_full">Wall sits build leg endurance. Stand with back against a wall, feet shoulder-width apart. Slide down until knees are at 90-degree angle. Keep your back flat against the wall. Hold for 45 seconds. Your thighs should feel the burn. Rest and repeat for 3 sets.</string>
+
+    <!-- Day 17 -->
+    <string name="day17_title">Arm Circles</string>
+    <string name="day17_short">Perform 3 sets of 20 arm circles in each direction</string>
+    <string name="day17_full">Arm circles improve shoulder mobility and strength. Extend arms to sides at shoulder height. Make small circles forward for 20 repetitions, then reverse direction. Focus on keeping arms straight and engaging shoulder muscles. This exercise helps prevent shoulder injuries and improves posture.</string>
+
+    <!-- Day 18 -->
+    <string name="day18_title">Calf Raises</string>
+    <string name="day18_short">Do 3 sets of 20 calf raises</string>
+    <string name="day18_full">Calf raises strengthen your lower legs. Stand with feet hip-width apart. Rise onto your toes as high as possible, hold for a moment, then lower slowly. For added challenge, perform on a step to increase range of motion. This exercise improves ankle stability and athletic performance.</string>
+
+    <!-- Day 19 -->
+    <string name="day19_title">Russian Twists</string>
+    <string name="day19_short">Perform 3 sets of 15 Russian twists per side</string>
+    <string name="day19_full">Russian twists target your obliques. Sit on floor with knees bent, lean back slightly. Clasp hands together and twist torso from side to side. Keep feet lifted for added challenge. Move with control, twisting from your core rather than your shoulders. This builds rotational strength and core stability.</string>
+
+    <!-- Day 20 -->
+    <string name="day20_title">Incline Push-ups</string>
+    <string name="day20_short">Do 3 sets of 12 incline push-ups</string>
+    <string name="day20_full">Incline push-ups are a great variation for building chest and arm strength. Place hands on a sturdy elevated surface like a bench or step. Perform push-ups with the same form as standard push-ups. This variation reduces the intensity while maintaining proper form and building strength.</string>
+
+    <!-- Day 21 -->
+    <string name="day21_title">Recovery Walk</string>
+    <string name="day21_short">Take a 20-minute mindful walk</string>
+    <string name="day21_full">Three weeks complete! Take a mindful walk outdoors. Focus on your surroundings, breathing, and the feeling of movement. Use this time to reflect on your progress. Walking reduces stress, improves circulation, and provides mental clarity. Celebrate your consistency and commitment.</string>
+
+    <!-- Day 22 -->
+    <string name="day22_title">Side Lunges</string>
+    <string name="day22_short">Perform 3 sets of 10 side lunges per leg</string>
+    <string name="day22_full">Side lunges target inner and outer thighs. Step wide to one side, bending that knee while keeping the other leg straight. Push off to return to center. Keep your chest up and back straight throughout. This exercise improves lateral movement and hip mobility.</string>
+
+    <!-- Day 23 -->
+    <string name="day23_title">Leg Raises</string>
+    <string name="day23_short">Do 3 sets of 12 leg raises</string>
+    <string name="day23_full">Leg raises strengthen lower abdominals. Lie on your back with legs straight. Lift legs toward ceiling while keeping lower back pressed into floor. Lower slowly without letting feet touch floor. Control the movement throughout. This builds core strength and improves hip flexor stability.</string>
+
+    <!-- Day 24 -->
+    <string name="day24_title">Superman Holds</string>
+    <string name="day24_short">Hold superman position for 30 seconds</string>
+    <string name="day24_full">Superman holds strengthen your lower back. Lie face down with arms extended overhead. Lift arms, chest, and legs off floor simultaneously. Hold the position, keeping neck neutral. Focus on squeezing glutes and back muscles. This exercise improves posture and prevents back pain.</string>
+
+    <!-- Day 25 -->
+    <string name="day25_title">Jump Squats</string>
+    <string name="day25_short">Do 3 sets of 8 jump squats</string>
+    <string name="day25_full">Jump squats add explosive power to the basic squat. Lower into a squat, then explosively jump up. Land softly and immediately lower into next repetition. Land with knees slightly bent to absorb impact. This plyometric exercise builds power and cardiovascular fitness.</string>
+
+    <!-- Day 26 -->
+    <string name="day26_title">Bear Crawls</string>
+    <string name="day26_short">Perform bear crawls for 30 seconds, 3 sets</string>
+    <string name="day26_full">Bear crawls are a functional full-body exercise. Start on hands and feet with knees hovering above floor. Move opposite hand and foot forward simultaneously. Keep back flat and hips low. This exercise improves coordination, core strength, and shoulder stability.</string>
+
+    <!-- Day 27 -->
+    <string name="day27_title">Bird Dogs</string>
+    <string name="day27_short">Do 3 sets of 10 bird dogs per side</string>
+    <string name="day27_full">Bird dogs improve core stability and balance. Start on hands and knees. Extend one arm forward and opposite leg back while keeping hips level. Hold briefly, then return to start. Alternate sides slowly with control. This exercise builds spinal stability and coordination.</string>
+
+    <!-- Day 28 -->
+    <string name="day28_title">Full Body Stretch</string>
+    <string name="day28_short">15-minute full body stretching routine</string>
+    <string name="day28_full">Take 15 minutes to stretch your entire body. Include neck rolls, shoulder stretches, cat-cow pose, hamstring stretches, quad stretches, hip openers, and spinal twists. Hold each stretch for 30 seconds. Focus on deep breathing and releasing tension. Stretching improves recovery and flexibility.</string>
+
+    <!-- Day 29 -->
+    <string name="day29_title">Cardio Mix</string>
+    <string name="day29_short">20 minutes of varied cardio exercises</string>
+    <string name="day29_full">Combine different cardio exercises for 20 minutes. Alternate between jumping jacks, high knees, mountain climbers, and burpees. Do each for 30 seconds with 15 seconds rest between exercises. Repeat the circuit 4 times. This challenges your cardiovascular system in different ways.</string>
+
+    <!-- Day 30 -->
+    <string name="day30_title">Celebration Workout</string>
+    <string name="day30_short">Review your journey and celebrate success</string>
+    <string name="day30_full">Congratulations! You have completed 30 days of fitness. Today, choose your favorite exercises from the past month and create your own celebration workout. Reflect on your progress, take photos, and set new fitness goals. You have built healthy habits that will last a lifetime!</string>
+</resources>
